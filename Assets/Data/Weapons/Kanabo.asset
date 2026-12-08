@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7649b6cd3ed3bc1408ca74c4a825713d, type: 3}
+  m_Name: Kanabo
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: Kanabo
+  icon: {fileID: 0}
+  kind: 1
+  lightAttackDamage: 30
+  heavyAttackDamage: 50
+  hitboxRadius: 0
+  knockbackForce: 8
+  sweepRadius: 0.1
+  hitCue: {fileID: 0}
+  heldPrefab: {fileID: 5284739083095381274, guid: 804fb62478ed4b64abffd44ac74d5980, type: 3}
+  pickupPrefab: {fileID: 6882477737929652379, guid: 0eb8cc500b739114785f7428e339c019, type: 3}
+  lightAttacks:
+  - name: Golpe descendente
+    state: Kanabo_1
+    length: 1.9000003
+    rate: 1.4
+    startAt: 0.0125
+    hitStart: 0.525
+    impact: 0.6125
+    hitEnd: 0.625
+    hitStart2: 0
+    hitEnd2: 0
+    chainOpen: 0.625
+    moveCancel: 0.79375
+    reach: 1.1481538
+    stepToImpact: 0.009115847
+    hitStop: 0.06
+    footIK: 1
+    twoHanded: 1
+    leftLeads: 0
+    windUpPace: 0.91
+    strikePace: 1.75
+    recoveryPace: 1.04
+    commitStep: 0.35
+    maxFreeStep: 0
+  - name: Barrido
+    state: Kanabo_2
+    length: 1.3
+    rate: 1.3
+    startAt: 0.37
+    hitStart: 0.45
+    impact: 0.5
+    hitEnd: 0.5875
+    hitStart2: 0
+    hitEnd2: 0
+    chainOpen: 0.5875
+    moveCancel: 0.773125
+    reach: 1.1766176
+    stepToImpact: 0
+    hitStop: 0.06
+    footIK: 1
+    twoHanded: 1
+    leftLeads: 0
+    windUpPace: 0.91
+    strikePace: 1.75
+    recoveryPace: 1.04
+    commitStep: 0.35
+    maxFreeStep: 0
+  heavyAttack:
+    name: Golpe alto
+    state: Kanabo_Fuerte
+    length: 1.9333334
+    rate: 1.15
+    startAt: 0
+    hitStart: 0.375
+    impact: 0.425
+    hitEnd: 0.45
+    hitStart2: 0
+    hitEnd2: 0
+    chainOpen: 0.725
+    moveCancel: 0.725
+    reach: 1.7761135
+    stepToImpact: 0
+    hitStop: 0.09
+    footIK: 0
+    twoHanded: 0
+    leftLeads: 0
+    windUpPace: 0.78
+    strikePace: 1.82
+    recoveryPace: 0.98
+    commitStep: 0.45
+    maxFreeStep: 0
+  weaponId: kanabo

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Kick_Body
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: 5fba9bb360f58004db4a64611a7e52cd, type: 3}
+  - {fileID: 8300000, guid: 426eb9c2947d95d48bf8abc529bd7c8f, type: 3}
+  - {fileID: 8300000, guid: fab28f2f652a5cb4c936d81c9e0d41d9, type: 3}
+  - {fileID: 8300000, guid: e8aeec0d0e320aa4998b37f3cee16cd2, type: 3}
+  - {fileID: 8300000, guid: 6fbbb77ea720b8f45826dfb6194d2681, type: 3}
+  volume: 1
+  volumeJitter: 0.1
+  pitch: {x: 0.88, y: 0.98}
+  spatialBlend: 0.8
+  minDistance: 3
+  maxDistance: 40
+  category: 0
+  priority: 30
+  maxVoices: 3
+  minInterval: 0.04
+  ducks: 1
+  layer: {fileID: 11400000, guid: c65fc883466aa4a43b843cd022566b8b, type: 2}

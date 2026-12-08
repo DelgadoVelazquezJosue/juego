@@ -1,0 +1,393 @@
+{
+ "SamuraiCharacter": {
+  "source": "samchar/source/Personaje+Espada.fbx",
+  "exclude": [
+   "Katana_Guarda_low"
+  ],
+  "height": 1.92,
+  "joints": {
+   "Hips": [
+    0,
+    -0.045,
+    0.99
+   ],
+   "Neck": [
+    0,
+    -0.045,
+    1.555
+   ],
+   "Head": [
+    0,
+    -0.04,
+    1.64
+   ],
+   "HeadTop": [
+    0,
+    -0.06,
+    1.85
+   ],
+   "LeftArm": [
+    0.17,
+    -0.05,
+    1.475
+   ],
+   "LeftForeArm": [
+    0.4,
+    -0.09,
+    1.31
+   ],
+   "LeftHand": [
+    0.63,
+    -0.13,
+    1.16
+   ],
+   "LeftHandTip": [
+    0.695,
+    -0.17,
+    1.03
+   ],
+   "LeftUpLeg": [
+    0.1,
+    -0.04,
+    0.93
+   ],
+   "LeftLeg": [
+    0.12,
+    -0.03,
+    0.49
+   ],
+   "LeftFoot": [
+    0.15,
+    0.0,
+    0.1
+   ],
+   "LeftToeBase": [
+    0.16,
+    -0.13,
+    0.013
+   ],
+   "LeftToe_End": [
+    0.17,
+    -0.2,
+    0.013
+   ]
+  }
+ },
+ "NightHunter": {
+  "source": "night/src/tripo_convert_5a77bb42-e408-4908-8bfa-2a9aad3be801.fbx",
+  "height": 1.85,
+  "faces": 90000,
+  "joints": {
+   "Hips": [
+    0,
+    -0.03,
+    0.96
+   ],
+   "Neck": [
+    0,
+    -0.03,
+    1.53
+   ],
+   "Head": [
+    0,
+    -0.015,
+    1.6
+   ],
+   "HeadTop": [
+    0,
+    -0.01,
+    1.81
+   ],
+   "LeftArm": [
+    0.17,
+    -0.02,
+    1.43
+   ],
+   "LeftForeArm": [
+    0.25,
+    0.01,
+    1.18
+   ],
+   "LeftHand": [
+    0.315,
+    -0.04,
+    0.95
+   ],
+   "LeftHandTip": [
+    0.33,
+    -0.08,
+    0.8
+   ],
+   "LeftUpLeg": [
+    0.1,
+    0.0,
+    0.9
+   ],
+   "LeftLeg": [
+    0.165,
+    -0.03,
+    0.47
+   ],
+   "LeftFoot": [
+    0.24,
+    0.0,
+    0.11
+   ],
+   "LeftToeBase": [
+    0.26,
+    -0.12,
+    0.03
+   ]
+  }
+ },
+ "NinjaRawScan": {
+  "source": "ninja/source/Ninja.fbx",
+  "height": 1.85,
+  "faces": 60000,
+  "joints": {
+   "Hips": [
+    0,
+    -0.02,
+    0.98
+   ],
+   "Neck": [
+    0,
+    -0.04,
+    1.555
+   ],
+   "Head": [
+    0,
+    -0.06,
+    1.63
+   ],
+   "HeadTop": [
+    0,
+    -0.07,
+    1.84
+   ],
+   "HeadFront": [
+    0,
+    -0.25,
+    1.68
+   ],
+   "LeftArm": [
+    0.19,
+    -0.02,
+    1.45
+   ],
+   "LeftForeArm": [
+    0.27,
+    0.1,
+    1.17
+   ],
+   "LeftHand": [
+    0.07,
+    0.18,
+    0.98
+   ],
+   "LeftHandTip": [
+    -0.02,
+    0.2,
+    0.93
+   ],
+   "LeftUpLeg": [
+    0.1,
+    -0.02,
+    0.92
+   ],
+   "LeftLeg": [
+    0.18,
+    -0.01,
+    0.49
+   ],
+   "LeftFoot": [
+    0.23,
+    0.0,
+    0.12
+   ],
+   "LeftToeBase": [
+    0.24,
+    -0.12,
+    0.03
+   ],
+   "LeftToe_End": [
+    0.25,
+    -0.19,
+    0.03
+   ]
+  },
+  "limbs": [
+   {
+    "bones": [
+     "LeftArm",
+     "LeftForeArm",
+     "LeftHand"
+    ],
+    "radius": 0.08,
+    "radii": {
+     "LeftHand": 0.045
+    },
+    "cut": true
+   },
+   {
+    "bones": [
+     "RightArm",
+     "RightForeArm",
+     "RightHand"
+    ],
+    "radius": 0.08,
+    "radii": {
+     "RightHand": 0.045
+    },
+    "cut": true
+   }
+  ],
+  "tear": 3.0,
+  "weld": true
+ },
+ "CultMember": {
+  "source": "Logs/Rigging/CultMember.obj",
+  "height": 1.75,
+  "joints": {
+   "Hips": [
+    -0.16,
+    0.06,
+    0.97
+   ],
+   "Neck": [
+    -0.12,
+    0.08,
+    1.49
+   ],
+   "Head": [
+    -0.1,
+    0.07,
+    1.57
+   ],
+   "HeadTop": [
+    -0.08,
+    0.07,
+    1.74
+   ],
+   "HeadFront": [
+    0.15,
+    0.04,
+    1.62
+   ],
+   "LeftArm": [
+    0.04,
+    0.08,
+    1.43
+   ],
+   "LeftForeArm": [
+    0.3,
+    0.07,
+    1.43
+   ],
+   "LeftHand": [
+    0.55,
+    0.05,
+    1.45
+   ],
+   "LeftHandTip": [
+    0.66,
+    0.04,
+    1.44
+   ],
+   "RightArm": [
+    -0.31,
+    0.06,
+    1.46
+   ],
+   "RightForeArm": [
+    -0.44,
+    -0.12,
+    1.53
+   ],
+   "RightHand": [
+    -0.19,
+    -0.07,
+    1.53
+   ],
+   "RightHandTip": [
+    -0.09,
+    -0.05,
+    1.52
+   ],
+   "LeftUpLeg": [
+    -0.06,
+    0.06,
+    0.92
+   ],
+   "LeftLeg": [
+    0.1,
+    0.05,
+    0.5
+   ],
+   "LeftFoot": [
+    0.19,
+    0.06,
+    0.13
+   ],
+   "LeftToeBase": [
+    0.3,
+    0.0,
+    0.03
+   ],
+   "RightUpLeg": [
+    -0.26,
+    0.06,
+    0.92
+   ],
+   "RightLeg": [
+    -0.45,
+    0.05,
+    0.5
+   ],
+   "RightFoot": [
+    -0.57,
+    0.08,
+    0.12
+   ],
+   "RightToeBase": [
+    -0.63,
+    -0.1,
+    0.03
+   ]
+  },
+  "rotate_z": 90,
+  "mirror": false,
+  "pieces": {
+   "Hood_low": [
+    "Head",
+    "Neck"
+   ],
+   "Collar_low": [
+    "Neck",
+    "Spine2",
+    "Head"
+   ],
+   "cl_1_low": [
+    "Head",
+    "Neck",
+    "Spine2"
+   ],
+   "inner_eye_low": [
+    "Head"
+   ],
+   "outer_eye_low": [
+    "Head"
+   ]
+  },
+  "limbs": [
+   {
+    "bones": [
+     "RightArm",
+     "RightForeArm",
+     "RightHand"
+    ],
+    "radius": 0.09
+   }
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f8c14315d8ca024e84db5080ba465dd, type: 3}
+  m_Name: Nivel3_Capital
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterData
+  Title: La capital
+  Scenes:
+  - Capital
+  StartPoint: N3_Inicio
+  Age: {fileID: 0}
+  State: {fileID: 11400000, guid: 371642ac02b543449bc293fbf1700b8a, type: 2}
+  StartWeapon: {fileID: 0}
+  Intro:
+  - {fileID: 11400000, guid: 5cf9afd0da41e8d4c81f11eaec7769de, type: 2}
+  Ambience: {fileID: 8300000, guid: 092b6ea1054e1f64abdf72104a0d412e, type: 3}
+  LoadingTip: Trepa las murallas de la capital, cruza sus patios y enfrenta al Comandante.

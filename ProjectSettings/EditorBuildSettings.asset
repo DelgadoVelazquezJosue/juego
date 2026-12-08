@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 7dafc5738d39dfe4989449cae4545610
+  - enabled: 1
+    path: Assets/Scenes/Viaje.unity
+    guid: 0f79588786485924d8dbcb97e0da8131
+  - enabled: 1
+    path: Assets/Scenes/Asentamiento.unity
+    guid: c100c8b775a672d4fa9fcf69c76d759e
+  - enabled: 1
+    path: Assets/Scenes/Campos.unity
+    guid: 8dd74f77270de934fa191f258b1fe95b
+  - enabled: 1
+    path: Assets/Scenes/Bosque.unity
+    guid: 6a800fed40b64174e9336e86976afa5b
+  - enabled: 1
+    path: Assets/Scenes/Montana.unity
+    guid: 80416f3bec81035418c4e085d27cef7c
+  - enabled: 1
+    path: Assets/Scenes/Aldea.unity
+    guid: b925872d27dc97f41adcee6186cfe761
+  - enabled: 1
+    path: Assets/Scenes/Aldea_Huida.unity
+    guid: a70ea8b3ecf62754f9f7c3d8f2139934
+  - enabled: 1
+    path: Assets/Scenes/Capital.unity
+    guid: d95b1006f429bca4885870ec1268f142
+  - enabled: 1
+    path: Assets/Scenes/Level-1.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  m_configObjects:
+    com.unity.adaptivePerformance.basic.provider_settings: {fileID: 11400000, guid: c6ef807550e1d5d4f8f62150654c43c4, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: a05d3ea1cbc2fc047899cc876a688ec3, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 2e416146eadac0e44aa6f921663fc0fc, type: 2}
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f8c14315d8ca024e84db5080ba465dd, type: 3}
+  m_Name: Cap3_Despertar
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterData
+  Title: El despertar
+  Scenes:
+  - Aldea
+  StartPoint: Cap3_Inicio
+  Age: {fileID: 11400000, guid: 8927ebc55fc570043b09d98a9f2f53fd, type: 2}
+  State: {fileID: 0}
+  StartWeapon: {fileID: 0}
+  Intro: []
+  Ambience: {fileID: 0}
+  LoadingTip: 

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Hand_Plant
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: f69bfac78906e964385bb9f360f9f6dd, type: 3}
+  - {fileID: 8300000, guid: 13ed859a5e80fd7459c4ebb187132711, type: 3}
+  - {fileID: 8300000, guid: fb02f31b415f6a441a2752f856173010, type: 3}
+  - {fileID: 8300000, guid: d19e68a1cda9cee4f920071d1b44739d, type: 3}
+  - {fileID: 8300000, guid: 20ffb2002d8d8c643b9073ae7d8a8eea, type: 3}
+  volume: 0.55
+  volumeJitter: 0.1
+  pitch: {x: 1.1, y: 1.3}
+  spatialBlend: 1
+  minDistance: 3
+  maxDistance: 40
+  category: 2
+  priority: 120
+  maxVoices: 2
+  minInterval: 0.04
+  ducks: 0
+  layer: {fileID: 0}

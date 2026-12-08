@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Cloth
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: 35b7576c7e175594d8e8f8630f6bbcf5, type: 3}
+  - {fileID: 8300000, guid: 42fc56c28753fea4aa6ab91e6cbcdad4, type: 3}
+  - {fileID: 8300000, guid: cf5ef97b76031a846b754a0dbf564e0c, type: 3}
+  - {fileID: 8300000, guid: e515d0f7ec23f3f499ae3d489ed4dbf1, type: 3}
+  - {fileID: 8300000, guid: 495e368e03f25cb4fa5a0adf92e0b0ba, type: 3}
+  - {fileID: 8300000, guid: 7ba138063f968ac47acdd55a98298705, type: 3}
+  volume: 0.45
+  volumeJitter: 0.1
+  pitch: {x: 0.95, y: 1.05}
+  spatialBlend: 1
+  minDistance: 3
+  maxDistance: 40
+  category: 2
+  priority: 160
+  maxVoices: 3
+  minInterval: 0.04
+  ducks: 0
+  layer: {fileID: 0}

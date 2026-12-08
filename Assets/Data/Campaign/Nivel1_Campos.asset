@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f8c14315d8ca024e84db5080ba465dd, type: 3}
+  m_Name: Nivel1_Campos
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterData
+  Title: Los campos
+  Scenes:
+  - Asentamiento
+  - Campos
+  - Bosque
+  - Montana
+  StartPoint: N1_Inicio
+  Age: {fileID: 0}
+  State: {fileID: 11400000, guid: 3b2401a2713a98141b66096032eedb57, type: 2}
+  StartWeapon: {fileID: 0}
+  Intro:
+  - {fileID: 11400000, guid: f5d7551854cb21e4a8ae5e3fbffc843b, type: 2}
+  Ambience: {fileID: 8300000, guid: 73db58eef279454418aad5877f6879a3, type: 3}
+  LoadingTip: 'Noche. El asentamiento arde: escapa por los tejados. SHIFT corre, ESPACIO salta y trepa, C te agacha o te desliza.'

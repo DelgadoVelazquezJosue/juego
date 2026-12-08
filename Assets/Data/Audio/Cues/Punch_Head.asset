@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Punch_Head
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: d2332ebb98b07fc41a80c3a401ec0d1e, type: 3}
+  - {fileID: 8300000, guid: 05249880546a00e47a97bf102523160c, type: 3}
+  - {fileID: 8300000, guid: df96225b36ee8de4cb0f3b15030a45f9, type: 3}
+  - {fileID: 8300000, guid: 3784b3f5c734b694fb669637f1599d9c, type: 3}
+  - {fileID: 8300000, guid: 9dc84f45d68a0dd4f9484e148ac532a8, type: 3}
+  - {fileID: 8300000, guid: dfc324a9ca83aeb4686f2032f1b84c4c, type: 3}
+  - {fileID: 8300000, guid: b88eb723fe398e34baa0ebc3a6c10529, type: 3}
+  - {fileID: 8300000, guid: 6a1d1c43f4e20b74fb7fc2b683661bf4, type: 3}
+  - {fileID: 8300000, guid: e2fd101af5b958a40a62a093f6770451, type: 3}
+  - {fileID: 8300000, guid: 3b46854a2edc1774c9a3484227c20f35, type: 3}
+  - {fileID: 8300000, guid: bc3fa0ebaeb8b4646b111f4e09bf8abb, type: 3}
+  - {fileID: 8300000, guid: 5587bd48b3d8b92478cad978272aee0f, type: 3}
+  - {fileID: 8300000, guid: fe5b7befb13d287478ed6c13577681fb, type: 3}
+  - {fileID: 8300000, guid: 648bb6f0eb4ad8f4395b80e4d7f9e2fe, type: 3}
+  - {fileID: 8300000, guid: d9b150b870e402d4cb2ae96990c486f3, type: 3}
+  - {fileID: 8300000, guid: 34dc2ae5a6caa40468e17d0fdbe93554, type: 3}
+  - {fileID: 8300000, guid: 07f19d54cb9946d4897cea24d95e4c72, type: 3}
+  - {fileID: 8300000, guid: 54d908f35b3c8af46b6661ba2c7f617a, type: 3}
+  volume: 0.85
+  volumeJitter: 0.1
+  pitch: {x: 1, y: 1.12}
+  spatialBlend: 0.8
+  minDistance: 3
+  maxDistance: 40
+  category: 0
+  priority: 40
+  maxVoices: 3
+  minInterval: 0.04
+  ducks: 1
+  layer: {fileID: 0}

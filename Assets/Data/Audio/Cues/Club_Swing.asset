@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Club_Swing
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: 08943f40bbba38c449a38e3e08e91e9d, type: 3}
+  - {fileID: 8300000, guid: 8fd3fbca9b9603744a51ef0e95c85a13, type: 3}
+  - {fileID: 8300000, guid: 50b4364d36c96d444897a54abec1c5b5, type: 3}
+  - {fileID: 8300000, guid: 7309c72c9b118644a92d8a336c11f5d4, type: 3}
+  - {fileID: 8300000, guid: 30b231e5242a395418b28479ead5cc81, type: 3}
+  - {fileID: 8300000, guid: 6d0cd46309bf441429ab66ba7cf82b93, type: 3}
+  - {fileID: 8300000, guid: 817d7e57605bc5244b0d6dd279638656, type: 3}
+  - {fileID: 8300000, guid: 146500751ea941b47b524a1d73e45ddd, type: 3}
+  - {fileID: 8300000, guid: b5db79a0894793a4faecb552ee58d77c, type: 3}
+  - {fileID: 8300000, guid: 56e3c3947a1575a4c803ea5e4097cf02, type: 3}
+  - {fileID: 8300000, guid: ecf6509ed106a354792fa1d24770fa54, type: 3}
+  - {fileID: 8300000, guid: a041a46eeb480f847a8e442af74e05c9, type: 3}
+  - {fileID: 8300000, guid: 02922d0f78880c541b5ab238472059c6, type: 3}
+  - {fileID: 8300000, guid: 635ce84cae78ecf4b81cb9848da80c9f, type: 3}
+  volume: 0.9
+  volumeJitter: 0.1
+  pitch: {x: 0.6, y: 0.7}
+  spatialBlend: 1
+  minDistance: 3
+  maxDistance: 40
+  category: 0
+  priority: 105
+  maxVoices: 2
+  minInterval: 0.04
+  ducks: 0
+  layer: {fileID: 0}

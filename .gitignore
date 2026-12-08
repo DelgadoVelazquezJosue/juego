@@ -1,0 +1,61 @@
+# Archivos y carpetas generados por Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Tt]mp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+/[Mm]emoryCaptures/
+/[Uu]IElementsSchema/
+/[Pp]rofilerCaptures/
+
+# Iluminación horneada: se genera en cada máquina al hornear y no se sube.
+# Unity la guarda en una carpeta con el nombre de la escena (Assets/Scenes/<Escena>/)
+# y crea el .meta de esa carpeta. Los .unity.meta de las escenas sí se suben.
+# No guardes otros assets dentro de subcarpetas de Assets/Scenes/.
+/Assets/Scenes/*/
+/Assets/Scenes/*.meta
+!/Assets/Scenes/*.unity.meta
+
+# Archivos de soluciones e IDEs (Visual Studio, Rider, VS Code)
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Configuraciones de IDEs
+.vs/
+.idea/
+.vscode/
+
+# Crash reports de Unity
+sysinfo.txt
+crashlytics-build.properties
+
+/tmp
+
+# Descargas originales de modelos (ZIP de Sketchfab) en la raíz: se conservan en cada máquina, no se suben.
+# Lo que se usa está extraído en Assets/ThirdParty/Sketchfab (P42).
+/*.zip
+
+# Lo que el editor y las herramientas generan en cada máquina (2026-12-02): capturas de prueba, las copias de
+# recuperación de Unity tras un cierre inesperado y la caché de Python de los scripts de AmbientCG.
+/Assets/Screenshots/
+/Assets/Screenshots.meta
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+__pycache__/
+__pycache__.meta

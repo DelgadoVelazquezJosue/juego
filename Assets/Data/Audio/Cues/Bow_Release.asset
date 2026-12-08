@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Bow_Release
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: fb36c2297da5a28468828e7a9dd92bf1, type: 3}
+  - {fileID: 8300000, guid: 2c01d4fa4e6601a42ae4b844dc04f43f, type: 3}
+  - {fileID: 8300000, guid: 85ef3ed2bc8b836409ca0b55c98b568f, type: 3}
+  volume: 0.7
+  volumeJitter: 0.1
+  pitch: {x: 0.97, y: 1.04}
+  spatialBlend: 1
+  minDistance: 8
+  maxDistance: 45
+  category: 0
+  priority: 90
+  maxVoices: 2
+  minInterval: 0.04
+  ducks: 0
+  layer: {fileID: 0}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Voice_Pesado_HurtHeavy
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: a784017ce64bac44db91fe91efda4f98, type: 3}
+  - {fileID: 8300000, guid: 7da05c004d4cee545b1860b7e1d57c90, type: 3}
+  volume: 0.9
+  volumeJitter: 0.08
+  pitch: {x: 0.97, y: 1.03}
+  spatialBlend: 1
+  minDistance: 3
+  maxDistance: 35
+  category: 1
+  priority: 70
+  maxVoices: 2
+  minInterval: 0.1
+  ducks: 0
+  layer: {fileID: 0}

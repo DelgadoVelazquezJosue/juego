@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Land
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: 4952fa23a887895428a23b421d16546e, type: 3}
+  - {fileID: 8300000, guid: 1dbd02f558b5b7d43b1ff5406d9dc0e1, type: 3}
+  - {fileID: 8300000, guid: b92e48bcd5ad6a349b9ad9077ea275f4, type: 3}
+  - {fileID: 8300000, guid: fd46172f1c8baa9428a384e6fea441c2, type: 3}
+  - {fileID: 8300000, guid: 3560bfb6a5906834884b191b3573a741, type: 3}
+  volume: 0.65
+  volumeJitter: 0.1
+  pitch: {x: 0.95, y: 1.05}
+  spatialBlend: 1
+  minDistance: 3
+  maxDistance: 40
+  category: 2
+  priority: 90
+  maxVoices: 1
+  minInterval: 0.04
+  ducks: 0
+  layer: {fileID: 11400000, guid: a406c3c3c22f28d48b7c52810711679b, type: 2}

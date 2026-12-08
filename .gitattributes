@@ -1,0 +1,90 @@
+# Normaliza fin de línea a LF para todo archivo de texto.
+# Evita diffs gigantes/falsos cuando el equipo mezcla Windows y macOS/Linux.
+* text=auto eol=lf
+
+# Código fuente
+*.cs text diff=csharp
+*.shader text
+*.cginc text
+*.hlsl text
+*.compute text
+
+# Archivos YAML de Unity: se tratan como texto (Force Text ya está activado
+# en ProjectSettings/EditorSettings.asset) y usan el merge driver de Unity
+# para resolver conflictos de escenas/prefabs de forma inteligente en vez de
+# un diff de texto plano. Requiere registrar el driver una vez por máquina;
+# ver docs/contexto.md §12 -> "Merge inteligente de Unity".
+*.unity text merge=unityyamlmerge eol=lf linguist-generated
+*.prefab text merge=unityyamlmerge eol=lf linguist-generated
+*.asset text merge=unityyamlmerge eol=lf linguist-generated
+*.mat text merge=unityyamlmerge eol=lf linguist-generated
+*.anim text merge=unityyamlmerge eol=lf linguist-generated
+*.controller text merge=unityyamlmerge eol=lf linguist-generated
+*.physicsMaterial2D text merge=unityyamlmerge eol=lf linguist-generated
+*.physicsMaterial text merge=unityyamlmerge eol=lf linguist-generated
+*.meta text merge=unityyamlmerge eol=lf linguist-generated -diff
+
+# LightingData.asset es BINARIO aunque la serialización sea Force Text.
+# Debe ir después de la regla *.asset para anularla; si git le convierte
+# los finales de línea, corrompe la iluminación horneada.
+LightingData.asset binary
+
+# Binarios: nunca como texto, para que git no intente diff/convertir line endings.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.psd binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.exr binary
+*.hdr binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.fbx binary
+*.obj binary
+*.blend binary
+*.3ds binary
+*.ttf binary
+*.otf binary
+*.dll binary
+*.unitypackage binary
+*.cubemap binary
+
+# --- Git LFS solo para el mocap (decisión P35, 2026-10-05) ---
+# Las tomas de mocap pesan ~5 MB cada una (cientos de MB en total). Solo afecta a los archivos
+# nuevos de estas carpetas: no reescribe el historial. Cada máquina necesita Git LFS instalado
+# ("git lfs install" una vez). Ver docs/contexto.md §12.
+Assets/ThirdParty/Kinematica/**/*.[fF][bB][xX] filter=lfs diff=lfs merge=lfs -text
+Assets/ThirdParty/100STYLE/**/*.[fF][bB][xX] filter=lfs diff=lfs merge=lfs -text
+Assets/ThirdParty/CMU/**/*.[fF][bB][xX] filter=lfs diff=lfs merge=lfs -text
+Assets/ThirdParty/ACCAD/**/*.[fF][bB][xX] filter=lfs diff=lfs merge=lfs -text
+# La base de datos horneada de motion matching (~30 MB de YAML; se regenera con
+# Tools -> Warrior Woke -> Construir Datos de Motion Matching). Ampliación de P35 del 2026-10-07.
+Assets/Data/MxM/*_AnimData.asset filter=lfs diff=lfs merge=lfs -text
+# Los modelos y las texturas de Sketchfab de los enemigos y las armas (~56 MB; P42, 2026-10-13).
+Assets/ThirdParty/Sketchfab/**/*.[fF][bB][xX] filter=lfs diff=lfs merge=lfs -text
+Assets/ThirdParty/Sketchfab/**/*.dae filter=lfs diff=lfs merge=lfs -text
+Assets/ThirdParty/Sketchfab/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+Assets/ThirdParty/Sketchfab/**/*.png filter=lfs diff=lfs merge=lfs -text
+# Las texturas PBR CC0 de ambientCG del asentamiento (~24 MB; P53, 2026-11-12).
+Assets/ThirdParty/AmbientCG/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+# Las ramas, las hojas y las rocas CC0 de Poly Haven de la vegetación (~14 MB; P57, 2026-11-19).
+Assets/ThirdParty/PolyHaven/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+Assets/ThirdParty/PolyHaven/**/*.png filter=lfs diff=lfs merge=lfs -text
+Assets/ThirdParty/PolyHaven/**/*.[fF][bB][xX] filter=lfs diff=lfs merge=lfs -text
+# Las mallas combinadas del escenario de cada nivel (~26 MB de YAML en Asentamiento; las genera
+# SceneryMerger desde el constructor del nivel). Ampliación de P35 del 2026-11-29.
+Assets/Data/Scenery/*.asset filter=lfs diff=lfs merge=lfs -text
+
+# --- Opcional a futuro: Git LFS para el resto del arte ---
+# Si el repo empieza a pesar mucho por arte/animaciones (ya hay .fbx de varios MB),
+# descomenta estas líneas, corre "git lfs install" y "git lfs migrate import --include=...".
+# Todo el equipo necesitará instalar Git LFS. Ver docs/contexto.md §12 -> "Git LFS".
+# *.fbx filter=lfs diff=lfs merge=lfs -text
+# *.psd filter=lfs diff=lfs merge=lfs -text
+# *.png filter=lfs diff=lfs merge=lfs -text
+# *.exr filter=lfs diff=lfs merge=lfs -text
+# *.wav filter=lfs diff=lfs merge=lfs -text

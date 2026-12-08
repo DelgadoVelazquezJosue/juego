@@ -1,0 +1,40 @@
+{
+  "reglas": [
+    {
+      "nombre": "lógica de juego",
+      "codigo": ["Assets/scripts/**/*.cs", "Assets/ThirdParty/**/*.cs"],
+      "excluir": ["Assets/scripts/Editor/**"],
+      "docs": ["docs/features.md", "docs/arquitectura.md"]
+    },
+    {
+      "nombre": "herramientas de editor",
+      "codigo": ["Assets/scripts/Editor/**/*.cs"],
+      "docs": ["docs/arquitectura.md"]
+    },
+    {
+      "nombre": "escenas, prefabs y estructura",
+      "codigo": [
+        "Assets/Scenes/**/*.unity",
+        "Assets/Prefabs/**/*.prefab",
+        "Assets/**/*.asmdef",
+        "Packages/manifest.json",
+        "ProjectSettings/TagManager.asset",
+        "ProjectSettings/ProjectSettings.asset",
+        "ProjectSettings/EditorBuildSettings.asset"
+      ],
+      "docs": ["docs/arquitectura.md"]
+    },
+    {
+      "nombre": "datos de juego y animación",
+      "codigo": ["Assets/Data/**/*.asset", "Assets/**/*.controller"],
+      "docs": ["docs/features.md", "docs/arquitectura.md"]
+    },
+    {
+      "nombre": "controles",
+      "codigo": ["Assets/**/*.inputactions", "ProjectSettings/InputManager.asset"],
+      "docs": ["docs/contexto.md", "docs/features.md"]
+    }
+  ],
+  "exentos": ["Assets/Tests/**", "Assets/scripts/Editor/**/*PlayModeTest*.cs"],
+  "ignorarSoloComentarios": true
+}

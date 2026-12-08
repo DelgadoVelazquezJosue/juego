@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Block_Unarmed
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: 69272374a3b259242be85a72ebc101bc, type: 3}
+  - {fileID: 8300000, guid: 4b1d3959d3a3f424ba85eb445d8e8948, type: 3}
+  - {fileID: 8300000, guid: 2e003f0da8e796f4883623ba43b0b16d, type: 3}
+  - {fileID: 8300000, guid: 27bb9f922b01b0741a6f359b4f3d3c82, type: 3}
+  - {fileID: 8300000, guid: 85893250483367145bcf13b69ca2db5c, type: 3}
+  volume: 0.8
+  volumeJitter: 0.1
+  pitch: {x: 0.95, y: 1.05}
+  spatialBlend: 0.8
+  minDistance: 3
+  maxDistance: 40
+  category: 0
+  priority: 40
+  maxVoices: 3
+  minInterval: 0.04
+  ducks: 0
+  layer: {fileID: 0}

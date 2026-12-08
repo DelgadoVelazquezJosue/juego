@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Block_Heavy
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: 7db0565bd241e264d9694434b478a008, type: 3}
+  - {fileID: 8300000, guid: e848efed5fa8cad41b8cbb9e5a0874af, type: 3}
+  - {fileID: 8300000, guid: bf752552479cdd84cab584841ffee506, type: 3}
+  - {fileID: 8300000, guid: cccae03d24ebfb54aa82e1f6b428b591, type: 3}
+  - {fileID: 8300000, guid: b66067ffd794b5a44b55ba220819e708, type: 3}
+  volume: 1
+  volumeJitter: 0.1
+  pitch: {x: 0.8, y: 0.9}
+  spatialBlend: 0.8
+  minDistance: 3
+  maxDistance: 40
+  category: 0
+  priority: 25
+  maxVoices: 3
+  minInterval: 0
+  ducks: 0
+  layer: {fileID: 0}

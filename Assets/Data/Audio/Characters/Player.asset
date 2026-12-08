@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b41a692aa6d8d2f4c8ca647f1c910bc4, type: 3}
+  m_Name: Player
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterSounds
+  footstep: {fileID: 11400000, guid: a406c3c3c22f28d48b7c52810711679b, type: 2}
+  footstepLayer: {fileID: 0}
+  land: {fileID: 11400000, guid: 7d9bdb0536176464484cf77703d94c76, type: 2}
+  landHard: {fileID: 11400000, guid: 40c235619008c7145b2a5eddb9e0fd6b, type: 2}
+  bodyFall: {fileID: 11400000, guid: be7117233026bfc46867126ce8d023be, type: 2}
+  handPlant: {fileID: 11400000, guid: d389942db77e525469d1c56a28ea57f8, type: 2}
+  cloth: {fileID: 11400000, guid: 8fdd608a2fef811408216c788b13060f, type: 2}
+  slide: {fileID: 11400000, guid: f40c0c5b710ba474e84c2971272e6f09, type: 2}
+  effort: {fileID: 11400000, guid: 871f62cfc0c1f75418d204b64f746dc1, type: 2}
+  attackShout: {fileID: 0}
+  shoutChance: 0.35
+  hurt: {fileID: 11400000, guid: 87534ec05dac3fe4bb4b93b8029601c2, type: 2}
+  hurtHeavy: {fileID: 11400000, guid: dd304b40c228a33429fce2bd43eed1d4, type: 2}
+  death: {fileID: 11400000, guid: 9b3561a3470a1a444a0c589a80475b94, type: 2}
+  breathing: {fileID: 11400000, guid: 3aa39a183db62da4aba7f37cb6f36b54, type: 2}
+  voicePitch: 1

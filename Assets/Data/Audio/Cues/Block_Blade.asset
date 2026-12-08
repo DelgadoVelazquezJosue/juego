@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Block_Blade
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: 02688bed52364d14a80f79ef78460b65, type: 3}
+  - {fileID: 8300000, guid: 7c65c19905bc77146aabfa41adb45f03, type: 3}
+  - {fileID: 8300000, guid: bb8e9e45ac86d614296146d1a00aa53b, type: 3}
+  - {fileID: 8300000, guid: f58ecaafa6061cb4182f5941f14d8c35, type: 3}
+  - {fileID: 8300000, guid: f96df1221decc654db44397ad8dd5cff, type: 3}
+  - {fileID: 8300000, guid: abf62539ef4a5e14196c30972c1ef2cf, type: 3}
+  - {fileID: 8300000, guid: 7085bfe6631f05840a0552e2f694e0d6, type: 3}
+  - {fileID: 8300000, guid: 6786731cf21341347afd8e589ee21b3b, type: 3}
+  - {fileID: 8300000, guid: c613c43450aee7e45b9af79177e3aeba, type: 3}
+  - {fileID: 8300000, guid: 3b3600f0b52b27b4eae1bfca81cd6359, type: 3}
+  volume: 0.7
+  volumeJitter: 0.1
+  pitch: {x: 0.95, y: 1.05}
+  spatialBlend: 0.8
+  minDistance: 3
+  maxDistance: 40
+  category: 0
+  priority: 25
+  maxVoices: 3
+  minInterval: 0.04
+  ducks: 0
+  layer: {fileID: 0}

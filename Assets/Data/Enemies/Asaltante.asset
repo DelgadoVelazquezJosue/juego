@@ -1,0 +1,143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d164ef91c54d4334c8ef2d713d4a4bb8, type: 3}
+  m_Name: Asaltante
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyName: Asaltante ninja
+  kind: 0
+  bossStyle: 0
+  weapon: 3
+  maxHealth: 60
+  poise: 10
+  iFrames: 0.1
+  walkSpeed: 1.6
+  runSpeed: 4.6
+  strafeSpeed: 2
+  turnRate: 600
+  sightRange: 18
+  sightAngle: 70
+  hearingRange: 8
+  loseTime: 3
+  investigateTime: 4
+  preferredMin: 0.9
+  preferredMax: 1.3
+  attackIntervalMin: 0.8
+  attackIntervalMax: 1.4
+  attacks:
+  - name: Oi-zuki derecho
+    state: Karate_OiZuki_D
+    length: 1.0000002
+    rate: 1.2
+    activeStart: 0.275
+    activeEnd: 0.5375
+    damage: 8
+    heavy: 0
+    reach: 1.4398104
+    rootMotion: 1
+    bodyHit: 0
+    lunge: 0
+    windupHold: 0
+    vulnerableAfter: 0.15
+    next: 1
+    twoHanded: 0
+    leftLeads: 0
+    limb: 18
+  - name: Oi-zuki izquierdo
+    state: Karate_OiZuki_I
+    length: 1.0666668
+    rate: 1.2
+    activeStart: 0.4375
+    activeEnd: 0.5375
+    damage: 8
+    heavy: 0
+    reach: 1.3569187
+    rootMotion: 1
+    bodyHit: 0
+    lunge: 0
+    windupHold: 0
+    vulnerableAfter: 0.3
+    next: -1
+    twoHanded: 0
+    leftLeads: 0
+    limb: 17
+  - name: Gancho
+    state: Karate_Gancho
+    length: 1.2
+    rate: 1.2
+    activeStart: 0.2375
+    activeEnd: 0.45
+    damage: 10
+    heavy: 0
+    reach: 0.92169595
+    rootMotion: 0
+    bodyHit: 0
+    lunge: 0
+    windupHold: 0
+    vulnerableAfter: 0.3
+    next: -1
+    twoHanded: 0
+    leftLeads: 0
+    limb: 18
+  - name: Mawashi-geri
+    state: Karate_Mawashi
+    length: 2.266667
+    rate: 1.3
+    activeStart: 0.1625
+    activeEnd: 0.3125
+    damage: 14
+    heavy: 1
+    reach: 1.7155665
+    rootMotion: 1
+    bodyHit: 0
+    lunge: 0
+    windupHold: 0.3
+    vulnerableAfter: 0.6
+    next: -1
+    twoHanded: 0
+    leftLeads: 0
+    limb: 6
+  - name: Yoko-geri
+    state: Karate_Yoko
+    length: 1.4666669
+    rate: 1
+    activeStart: 0.2625
+    activeEnd: 0.425
+    damage: 12
+    heavy: 0
+    reach: 1.8032234
+    rootMotion: 1
+    bodyHit: 0
+    lunge: 0
+    windupHold: 0
+    vulnerableAfter: 0.45
+    next: -1
+    twoHanded: 0
+    leftLeads: 0
+    limb: 6
+  blockChance: 0.2
+  dodgeChance: 0.3
+  punishChance: 0.5
+  guardDamageKept: 0.3
+  stance: 0
+  dodgeSlides: 0
+  knockedDownByHeavy: 1
+  arrowDamage: 10
+  arrowSpeed: 28
+  aimTime: 0.7
+  retreatDistance: 5
+  meleeEnterDistance: 0
+  meleeExitDistance: 6
+  meleePreferredMin: 1
+  meleePreferredMax: 1.6
+  switchTime: 0.86666673
+  dropWeapon: {fileID: 0}
+  dropChance: 1

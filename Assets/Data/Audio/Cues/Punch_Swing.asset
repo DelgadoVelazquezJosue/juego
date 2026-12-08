@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Punch_Swing
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: 84c0d5fb10247cf46932cdd82059001e, type: 3}
+  - {fileID: 8300000, guid: cd9ce3d435a1af64baf12fef106e228b, type: 3}
+  - {fileID: 8300000, guid: 60764ba3094a5c642a580503f6975005, type: 3}
+  - {fileID: 8300000, guid: db5b955daf721154db8b14cb422ed200, type: 3}
+  - {fileID: 8300000, guid: 92099a1efa5f59245ab4a996214b57da, type: 3}
+  - {fileID: 8300000, guid: 2407f375e64efa84cb9b59777f249e00, type: 3}
+  - {fileID: 8300000, guid: aa812098f86f37948a44285275b73dce, type: 3}
+  - {fileID: 8300000, guid: 5b5b2ae914b446e43984c7ff148dd853, type: 3}
+  volume: 0.5
+  volumeJitter: 0.1
+  pitch: {x: 1.05, y: 1.25}
+  spatialBlend: 0.8
+  minDistance: 3
+  maxDistance: 40
+  category: 0
+  priority: 100
+  maxVoices: 2
+  minInterval: 0.04
+  ducks: 0
+  layer: {fileID: 0}

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Step_Armor
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: 63c1f2432cd806246924540990ae0758, type: 3}
+  - {fileID: 8300000, guid: 0d0f202353ef49e43a72d4c8e874fce8, type: 3}
+  - {fileID: 8300000, guid: bc5cc09f586a105428de36cf03fc3850, type: 3}
+  - {fileID: 8300000, guid: 153ef3525df36434084451ea0202a93a, type: 3}
+  - {fileID: 8300000, guid: 8c344a890da3dd04784bd609d311b1ad, type: 3}
+  - {fileID: 8300000, guid: 04ace17f30ab5534da58eeeec8a24e0b, type: 3}
+  - {fileID: 8300000, guid: d4189783f168e2b49b50f5684fccae6e, type: 3}
+  - {fileID: 8300000, guid: ee44c9ef29868244fa93dbeb6ae60a32, type: 3}
+  volume: 0.3
+  volumeJitter: 0.2
+  pitch: {x: 0.95, y: 1.05}
+  spatialBlend: 1
+  minDistance: 2.5
+  maxDistance: 25
+  category: 2
+  priority: 190
+  maxVoices: 4
+  minInterval: 0.03
+  ducks: 0
+  layer: {fileID: 0}

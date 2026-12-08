@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7649b6cd3ed3bc1408ca74c4a825713d, type: 3}
+  m_Name: Katana
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: Katana
+  icon: {fileID: 0}
+  kind: 0
+  lightAttackDamage: 20
+  heavyAttackDamage: 35
+  hitboxRadius: 0
+  knockbackForce: 5
+  sweepRadius: 0.06
+  hitCue: {fileID: 0}
+  heldPrefab: {fileID: 1174703216861695759, guid: 0be62e9b8e05840428516ec0a2bafef4, type: 3}
+  pickupPrefab: {fileID: 2625942502910684641, guid: 1545a5097d752de4cb438788b08425b9, type: 3}
+  lightAttacks:
+  - name: Corte ascendente
+    state: Katana_1
+    length: 0.43333337
+    rate: 1.25
+    startAt: 0.05
+    hitStart: 0.3875
+    impact: 0.575
+    hitEnd: 0.7375
+    hitStart2: 0
+    hitEnd2: 0
+    chainOpen: 0.7375
+    moveCancel: 0.855625
+    reach: 1.14898
+    stepToImpact: 0.7071609
+    hitStop: 0.06
+    footIK: 0
+    twoHanded: 0
+    leftLeads: 0
+    windUpPace: 1.1
+    strikePace: 1.25
+    recoveryPace: 1
+    commitStep: 0
+    maxFreeStep: 0
+  - name: Corte diagonal descendente
+    state: Katana_2
+    length: 0.53333336
+    rate: 1.2
+    startAt: 0.2575
+    hitStart: 0.3375
+    impact: 0.4875
+    hitEnd: 0.6125
+    hitStart2: 0
+    hitEnd2: 0
+    chainOpen: 0.6125
+    moveCancel: 0.786875
+    reach: 1.169963
+    stepToImpact: 0.20618327
+    hitStop: 0.06
+    footIK: 0
+    twoHanded: 0
+    leftLeads: 0
+    windUpPace: 1.1
+    strikePace: 1.25
+    recoveryPace: 1
+    commitStep: 0
+    maxFreeStep: 0
+  - name: Corte con giro
+    state: Katana_3
+    length: 2
+    rate: 1.3
+    startAt: 0
+    hitStart: 0.275
+    impact: 0.3375
+    hitEnd: 0.3625
+    hitStart2: 0
+    hitEnd2: 0
+    chainOpen: 0.3625
+    moveCancel: 0.649375
+    reach: 1.1850444
+    stepToImpact: 1.4286107
+    hitStop: 0.06
+    footIK: 0
+    twoHanded: 0
+    leftLeads: 0
+    windUpPace: 1.1
+    strikePace: 1.25
+    recoveryPace: 1
+    commitStep: 0
+    maxFreeStep: 0
+  heavyAttack:
+    name: Estocada
+    state: Katana_Fuerte
+    length: 1.5666667
+    rate: 1.1
+    startAt: 0
+    hitStart: 0.1625
+    impact: 0.2125
+    hitEnd: 0.25
+    hitStart2: 0
+    hitEnd2: 0
+    chainOpen: 0.625
+    moveCancel: 0.625
+    reach: 0.94813466
+    stepToImpact: 2.9864483
+    hitStop: 0.09
+    footIK: 0
+    twoHanded: 0
+    leftLeads: 0
+    windUpPace: 0.85
+    strikePace: 1.3
+    recoveryPace: 1
+    commitStep: 0
+    maxFreeStep: 1.5
+  weaponId: katana

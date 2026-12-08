@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674f2bf8cf9d20e4a829043010ebcfb6, type: 3}
+  m_Name: Voice_Player_HurtHeavy
+  m_EditorClassIdentifier: Assembly-CSharp::SoundCue
+  clips:
+  - {fileID: 8300000, guid: ff9baa45ce51aa54e87c9485e95a3a73, type: 3}
+  - {fileID: 8300000, guid: eb644b2e90c451e43950b84af1057394, type: 3}
+  - {fileID: 8300000, guid: ddeed216589162d488e1fcf8c5fcdf1d, type: 3}
+  - {fileID: 8300000, guid: 71fc542106cea374d96524d83ef9461c, type: 3}
+  - {fileID: 8300000, guid: 1a909b11a45084a46a29e58497b17dbe, type: 3}
+  - {fileID: 8300000, guid: 80b9070931af001499d0440e1fa1fe37, type: 3}
+  - {fileID: 8300000, guid: d49a8361916fca648a667e48b77118d1, type: 3}
+  - {fileID: 8300000, guid: 85d5b3453c8d0d7438f113f38d02e1fa, type: 3}
+  volume: 0.9
+  volumeJitter: 0.08
+  pitch: {x: 0.97, y: 1.03}
+  spatialBlend: 1
+  minDistance: 3
+  maxDistance: 35
+  category: 1
+  priority: 70
+  maxVoices: 2
+  minInterval: 0.1
+  ducks: 0
+  layer: {fileID: 0}

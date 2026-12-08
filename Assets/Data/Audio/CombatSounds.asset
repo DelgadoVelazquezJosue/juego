@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 054fdacfcfa3fee43b289b57369a11dc, type: 3}
+  m_Name: CombatSounds
+  m_EditorClassIdentifier: Assembly-CSharp::CombatSounds
+  punchSwing: {fileID: 11400000, guid: d0aa16e217125364cbe57c9d4ba49154, type: 2}
+  kickSwing: {fileID: 11400000, guid: 160ae8542b6742b4d89ab95de5545c5f, type: 2}
+  bladeSwing: {fileID: 11400000, guid: 6cea0746efe2d014bb288f6a058365d0, type: 2}
+  clubSwing: {fileID: 11400000, guid: 6faecd0963541e34daa30390ad502259, type: 2}
+  bowRelease: {fileID: 11400000, guid: 650682f43ca63164d8cdfc3ae0668413, type: 2}
+  bowDraw: {fileID: 11400000, guid: a1b7146797f3e154da197e13f364750e, type: 2}
+  windUp: {fileID: 11400000, guid: 846a002e315b1c149a2537fd9a3156c2, type: 2}
+  punchBody: {fileID: 11400000, guid: b345769aa74a8cb41acfda3b1913a020, type: 2}
+  punchHead: {fileID: 11400000, guid: 3cf040a740eb67346882cefddb1d9f0e, type: 2}
+  kickBody: {fileID: 11400000, guid: 5b2bead68cabf18488297a83496c646f, type: 2}
+  bladeBody: {fileID: 11400000, guid: 1cfd8661634747f439784e1e4fd3d059, type: 2}
+  clubBody: {fileID: 11400000, guid: 309b4136a77bfab4699acab8d8d69eb2, type: 2}
+  chargeBody: {fileID: 11400000, guid: 6570d54570a872446a6b421a46ee80da, type: 2}
+  arrowBody: {fileID: 11400000, guid: 2821c74abbc06da40bb6d64447da6663, type: 2}
+  blockUnarmed: {fileID: 11400000, guid: 3d3ce5858cac24f4d9bbd3d2151d6de4, type: 2}
+  blockBlade: {fileID: 11400000, guid: 651cc5b4b315d164fa9c47438c6f5eb8, type: 2}
+  blockHeavy: {fileID: 11400000, guid: 7419a815cbb57f94b85d490816ee2d15, type: 2}
+  arrowWorld: {fileID: 11400000, guid: a8b432064cc395e4b876385a43c7dcbf, type: 2}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 346ba65efb3e6624a9c97e3e450fd84c, type: 3}
+  m_Name: Aldea_Dia
+  m_EditorClassIdentifier: Assembly-CSharp::EnvironmentState
+  SunEuler: {x: 34, y: 150, z: 0}
+  SunColor: {r: 1, g: 0.93, b: 0.82, a: 1}
+  SunIntensity: 1
+  AmbientSky: {r: 0.62, g: 0.64, b: 0.66, a: 1}
+  AmbientEquator: {r: 0.44, g: 0.44, b: 0.4, a: 1}
+  AmbientGround: {r: 0.08, g: 0.07, b: 0.06, a: 1}
+  FogColor: {r: 0.66, g: 0.66, b: 0.64, a: 1}
+  FogDensity: 0.012
+  SkyTint: {r: 0.6, g: 0.61, b: 0.62, a: 1}
+  SkyExposure: 1.1
+  CloudCover: 0.45
+  ActiveGroups: []
